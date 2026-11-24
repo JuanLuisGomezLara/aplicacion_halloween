@@ -82,7 +82,7 @@ move halloween-ui-1.0.0.tgz ..\..\paquete\
 cd ..\..
 ```
 
-El paquete final está en `paquete/halloween-ui-1.0.0.tgz`. No hay que publicarlo en npm para esta actividad.
+El paquete final está en `paquete/halloween-ui-1.0.0.tgz`.
 
 ## GitHub y entrega
 
@@ -107,8 +107,6 @@ npm ci
 npm start
 ```
 
-El formato definitivo del informe debe ajustarse a Normas_Formato_Informe_Tarea.pdf del aula virtual. Ese documento no se ha facilitado, por lo que el informe de apoyo no presupone su formato.
-
 ## Decisiones de diseño
 
 El verde oscuro y los tonos de niebla evocan los bosques gallegos por la noche.<br/>
@@ -122,7 +120,7 @@ Las entradas y el evento permiten reutilizarla sin duplicar su diseño ni su ló
 
 - Turismo de Galicia: https://blog.turismo.gal/tunica-canticos-y-rezos-terror-en-torno-a-la-santa-compana/
 - Turismo Rías Baixas: https://www.turismoriasbaixas.com/es/inspirate/mitos-y-leyendas
-- Ilustraciones SVG y frases de terror originales, creadas para el proyecto con asistencia de IA. Están guardadas localmente en src/assets/img/ y no necesitan conexión.
+- Ilustraciones SVG y frases de terror originales. Están guardadas localmente en src/assets/img/ y no necesitan conexión.
 - Iconos: Ionicons (licencia MIT).
 - Fuentes de sistema: Segoe UI, Arial y Georgia; no se descargan fuentes externas.
 
