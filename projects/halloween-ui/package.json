@@ -1,0 +1,20 @@
+{
+  "name": "halloween-ui",
+  "version": "1.0.0",
+  "peerDependencies": {
+    "@angular/common": "^20.3.0",
+    "@angular/core": "^20.3.0"
+  },
+  "dependencies": {
+    "tslib": "^2.3.0"
+  },
+  "sideEffects": false,
+  "description": "Tarjeta visual configurable de Halloween con entradas, variantes temáticas y evento de botón.",
+  "author": "Juan Luis Gómez Lara",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JuanLuisGomezLara/aplicacion_halloween.git",
+    "directory": "projects/halloween-ui"
+  }
+}

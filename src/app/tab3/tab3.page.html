@@ -1,0 +1,24 @@
+<ion-header><ion-toolbar>
+  <div class="masthead">
+    <span class="brand"><img class="brand-mark" src="assets/img/emblema.svg" alt="" />La Santa Compaña</span>
+    <span class="edition">Leyendas de Galicia</span>
+  </div>
+</ion-toolbar></ion-header>
+<ion-content><main class="page">
+  <p class="eyebrow">Galería · El rincón del terror</p>
+  <h1>Estampas de <em>otra vida.</em></h1>
+  <p class="intro">Lugares, símbolos y pequeñas historias. Tres ilustraciones para recorrer el paisaje de la leyenda.</p>
+  <div class="filters" role="group" aria-label="Filtrar ilustraciones">
+    <button type="button" [attr.aria-pressed]="filtro === 'todos'" (click)="filtro = 'todos'">Todas las escenas</button>
+    <button type="button" [attr.aria-pressed]="filtro === 'caminos'" (click)="filtro = 'caminos'">Caminos</button>
+    <button type="button" [attr.aria-pressed]="filtro === 'simbolos'" (click)="filtro = 'simbolos'">Símbolos</button>
+  </div>
+  <p class="results" aria-live="polite">{{ escenasVisibles.length }} escenas de la leyenda</p>
+  <section class="cards" aria-label="Ilustraciones de la leyenda">
+    @for (escena of escenasVisibles; track escena.titulo) {
+      <lib-monster-card [titulo]="escena.titulo" [imagen]="escena.imagen" [texto]="escena.texto"
+        [tipo]="escena.tipo" textoBoton="Mirar más de cerca" (botonPulsado)="verEscena($event)" />
+    }
+  </section>
+  <p class="source-note">Ilustraciones vectoriales y frases originales creadas para esta aplicación. Una interpretación artística del folclore, sin fotografías de lugares reales.</p>
+<footer class="page-footer"><span>Una mirada al folclore gallego. Relatos para leer cuando cae la noche.</span><span class="folio">HALLOWEEN · 2026</span></footer></main></ion-content>

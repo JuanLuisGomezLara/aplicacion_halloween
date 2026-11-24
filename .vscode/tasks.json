@@ -1,0 +1,25 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Iniciar Santa Compaña",
+      "type": "shell",
+      "command": "npm.cmd start",
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "Compilar aplicación",
+      "type": "shell",
+      "command": "npm.cmd run build",
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "Crear paquete halloween-ui",
+      "type": "shell",
+      "command": "npm.cmd run pack:lib",
+      "problemMatcher": []
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+
+> halloween-santa-compana@1.0.0 build
+> ng build halloween-ui && ng build app
+
+Building Angular Package
+
+------------------------------------------------------------------------------
+Building entry point 'halloween-ui'
+------------------------------------------------------------------------------
+- Compiling with Angular sources in partial compilation mode.
+√ Compiling with Angular sources in partial compilation mode.
+- Writing FESM and DTS bundles
+√ Writing FESM and DTS bundles
+- Copying assets
+√ Copying assets
+- Writing package manifest
+√ Writing package manifest
+√ Built halloween-ui
+
+------------------------------------------------------------------------------
+Built Angular Package
+- from: C:/Users/CampusFP/Desarrollo de Interfaces Ionic/halloween-santa-compana/projects/halloween-ui
+- to:   C:/Users/CampusFP/Desarrollo de Interfaces Ionic/halloween-santa-compana/dist/halloween-ui
+------------------------------------------------------------------------------
+
+Build at: 2026-11-24T08:57:02.959Z - Time: 1219ms
+
+> Building...
+√ Building...
+Initial chunk files   | Names         |  Raw size | Estimated transfer size
+chunk-VOETOXFK.js     | -             | 452.56 kB |               106.88 kB
+chunk-5E3BOWKZ.js     | -             |  36.70 kB |                12.75 kB
+polyfills-5CFQRCPP.js | polyfills     |  34.59 kB |                11.33 kB
+styles-YHFRUXOQ.css   | styles        |  33.27 kB |                 4.88 kB
+chunk-F5Y7QJUV.js     | -             |  10.16 kB |                 2.62 kB
+chunk-3GPJF3F4.js     | -             |   9.03 kB |                 3.34 kB
+chunk-WH2HIQK6.js     | -             |   5.58 kB |                 2.06 kB
+chunk-NVSXVIJF.js     | -             |   2.25 kB |               844 bytes
+chunk-3TZVTIKG.js     | -             |   1.04 kB |               486 bytes
+chunk-2NIBOUWM.js     | -             | 998 bytes |               998 bytes
+main-OTQA5ACR.js      | main          | 988 bytes |               988 bytes
+chunk-5VVODUTJ.js     | -             | 971 bytes |               971 bytes
+chunk-67MIX6SR.js     | -             | 932 bytes |               932 bytes
+chunk-4CLCTAJ7.js     | -             | 830 bytes |               830 bytes
+chunk-I547WOKC.js     | -             | 544 bytes |               544 bytes
+chunk-NMFL75IO.js     | -             |  99 bytes |                99 bytes
+
+                      | Initial total | 590.56 kB |               150.57 kB
+
+Lazy chunk files      | Names         |  Raw size | Estimated transfer size
+chunk-L3YI53WW.js     | tab2-page     |   5.66 kB |                 2.34 kB
+chunk-GCR6EC2A.js     | tab3-page     |   4.97 kB |                 2.06 kB
+chunk-NXZFNC23.js     | p-DmzFY5IC    |   4.97 kB |                 1.98 kB
+chunk-7ESQMBIE.js     | tab1-page     |   4.38 kB |                 1.77 kB
+chunk-ZDQDVAOA.js     | tabs-routes   |   4.29 kB |                 1.63 kB
+chunk-5EWIPD5T.js     | -             |   3.80 kB |                 1.42 kB
+chunk-QMXFHY42.js     | p-BV-zKay-    |   1.62 kB |               752 bytes
+chunk-CASEXNPQ.js     | p-BmVRXR1y    | 948 bytes |               948 bytes
+chunk-MV3N4AVQ.js     | p-CgkrslTX    | 677 bytes |               677 bytes
+chunk-QYS5DZMA.js     | p-Ck0lEczL    | 529 bytes |               529 bytes
+chunk-PAKCECR5.js     | p-D6Ynv7Xh    | 404 bytes |               404 bytes
+chunk-ZRIF2BJI.js     | p-Bz0dSlXZ    | 286 bytes |               286 bytes
+chunk-VB4HCX7M.js     | p-DX5m9g56    | 226 bytes |               226 bytes
+chunk-QCP3WUW2.js     | p-Dw7GNDKq    | 211 bytes |               211 bytes
+chunk-GEZ2DYUS.js     | p-BYRVyMu9    | 127 bytes |               127 bytes
+
+Application bundle generation complete. [10.703 seconds] - 2026-11-24T08:57:17.153Z
+
+Output location: C:\Users\CampusFP\Desarrollo de Interfaces Ionic\halloween-santa-compana\www
+
+npm notice
+npm notice New major version of npm available! 11.19.1 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice

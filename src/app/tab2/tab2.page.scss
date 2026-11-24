@@ -1,0 +1,6 @@
+.halloween-note { border: 1px solid #8c77463f; background: #bba16508; margin-top: 30px; padding: 26px; display: flex; gap: 22px; border-radius: 4px; }
+.halloween-note > span { color: #e7c989; font-size: 42px; }
+.halloween-note h2 { font-size: 27px; margin: 0 0 12px; }
+.halloween-note p:last-child { color: #afbeae; line-height: 1.8; font-size: 14px; margin: 0; }
+.halloween-note .eyebrow { font-size: 9px; margin-bottom: 12px; }
+@media (max-width:760px) { .halloween-note { padding: 20px; } .halloween-note > span { display: none; } }

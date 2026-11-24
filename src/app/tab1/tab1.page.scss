@@ -1,0 +1,13 @@
+.hero { display: grid; grid-template-columns: 1fr 1fr; gap: 58px; align-items: center; }
+.hero-copy { padding: 8px 0; }
+h1 { font-size: clamp(48px, 6vw, 76px); }
+.hero-quote { border-left: 1px solid #b99c61; padding-left: 18px; color: #e1d5bb; font-family: Georgia, serif; font-style: italic; font-size: 18px; line-height: 1.65; margin: 26px 0 20px; }
+.facts { display: grid; grid-template-columns: repeat(3,1fr); border-top: 1px solid #2b3c31; padding-top: 20px; margin: 24px 0 0; }
+dt { text-transform: uppercase; font-size: 9px; letter-spacing: .16em; color: #9aaf9f; margin-bottom: 8px; }
+dd { margin: 0; font-size: 13px; color: #eadbc0; }
+.night-note { display: flex; gap: 24px; align-items: center; padding: 26px 0 0; margin-top: 36px; border-top: 1px solid #2b3c31; }
+.note-number { color: #d8ba7e; font-size: 12px; letter-spacing: .1em; }
+.night-note h2 { margin: 0 0 8px; font-size: 25px; }
+.night-note p { font-size: 13px; line-height: 1.7; color: #a9bbaa; margin: 0; }
+.note-star { color: #c9ae76; font-size: 46px; margin-left: auto; }
+@media (max-width: 760px) { .hero { grid-template-columns: 1fr; gap: 28px; } h1 { font-size: 56px; } .hero-quote { font-size: 17px; margin: 20px 0 16px; } .night-note { gap: 14px; align-items: flex-start; } .note-star { display: none; } .night-note h2 { font-size: 23px; } }

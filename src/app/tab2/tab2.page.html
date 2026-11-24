@@ -1,0 +1,20 @@
+<ion-header><ion-toolbar>
+  <div class="masthead">
+    <span class="brand"><img class="brand-mark" src="assets/img/emblema.svg" alt="" />La Santa Compaña</span>
+    <span class="edition">Leyendas de Galicia</span>
+  </div>
+</ion-toolbar></ion-header>
+<ion-content><main class="page">
+  <p class="eyebrow">Historia · Secretos y leyendas</p>
+  <h1>Lo que cuenta <em>la noche.</em></h1>
+  <p class="intro">Una leyenda, muchas voces. Explora su procedencia, sus poderes y las formas de protección que conserva la tradición.</p>
+  <section class="cards" aria-label="Origen, poderes y protección">
+    @for (leyenda of leyendas; track leyenda.titulo) {
+      <lib-monster-card [titulo]="leyenda.titulo" [imagen]="leyenda.imagen"
+        [texto]="leyenda.texto" [tipo]="leyenda.tipo" textoBoton="Descubrir el relato"
+        (botonPulsado)="descubrir($event)" />
+    }
+  </section>
+  <section class="halloween-note"><span aria-hidden="true">✧</span><div><p class="eyebrow">Una noche para recordar</p><h2>Halloween y el mundo de los muertos</h2><p>Las ánimas, la oscuridad y el encuentro entre vivos y muertos convierten esta leyenda en un tema para Halloween. La Santa Compaña tiene su propia tradición: esta app la acerca a la noche de terror sin atribuirle un origen en Halloween.</p></div></section>
+  <p class="source-note">Para seguir leyendo: <a class="source-link" href="https://blog.turismo.gal/tunica-canticos-y-rezos-terror-en-torno-a-la-santa-compana/" target="_blank" rel="noopener noreferrer">Turismo de Galicia: la Santa Compaña</a> y <a class="source-link" href="https://www.turismoriasbaixas.com/es/inspirate/mitos-y-leyendas" target="_blank" rel="noopener noreferrer">Turismo Rías Baixas: mitos y leyendas</a>. Las versiones de la tradición oral pueden diferir.</p>
+<footer class="page-footer"><span>Una mirada al folclore gallego. Relatos para leer cuando cae la noche.</span><span class="folio">HALLOWEEN · 2026</span></footer></main></ion-content>

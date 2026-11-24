@@ -1,0 +1,4 @@
+.filters { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 16px; }
+.filters button { background: transparent; color: #b1c2b3; border: 1px solid #415247; border-radius: 30px; padding: 11px 18px; font-size: 12px; min-height: 44px; cursor: pointer; }
+.filters button[aria-pressed='true'] { background: #e7c989; color: #15231b; border-color: #e7c989; }
+.results { font-size: 11px; letter-spacing: .08em; color: #a7b6a9; margin-bottom: 20px; }

@@ -1,0 +1,30 @@
+
+> halloween-santa-compana@1.0.0 pack:lib
+> ng build halloween-ui && node scripts/pack-library.mjs
+
+Building Angular Package
+
+------------------------------------------------------------------------------
+Building entry point 'halloween-ui'
+------------------------------------------------------------------------------
+- Compiling with Angular sources in partial compilation mode.
+√ Compiling with Angular sources in partial compilation mode.
+- Writing FESM and DTS bundles
+√ Writing FESM and DTS bundles
+- Copying assets
+√ Copying assets
+- Writing package manifest
+√ Writing package manifest
+√ Built halloween-ui
+
+------------------------------------------------------------------------------
+Built Angular Package
+- from: C:/Users/CampusFP/Desarrollo de Interfaces Ionic/halloween-santa-compana/projects/halloween-ui
+- to:   C:/Users/CampusFP/Desarrollo de Interfaces Ionic/halloween-santa-compana/dist/halloween-ui
+------------------------------------------------------------------------------
+
+Build at: 2026-11-24T08:57:22.056Z - Time: 1027ms
+
+Paquete creado: paquete/halloween-ui-1.0.0.tgz
+Archivos incluidos: 6
+Tamaño comprimido: 4539 bytes

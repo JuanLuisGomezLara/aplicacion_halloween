@@ -1,0 +1,29 @@
+<ion-header><ion-toolbar>
+  <div class="masthead">
+    <span class="brand"><img class="brand-mark" src="assets/img/emblema.svg" alt="" />La Santa Compaña</span>
+    <span class="edition">Leyendas de Galicia</span>
+  </div>
+</ion-toolbar></ion-header>
+<ion-content>
+  <main class="page">
+    <div class="hero">
+      <section class="hero-copy">
+        <p class="eyebrow">Entre el mito y la niebla</p>
+        <h1>La Santa<br /><em>Compaña.</em></h1>
+        <p class="hero-quote">«Si ves sus luces entre la niebla,<br />quizá ya hayan pronunciado tu nombre».</p>
+        <p class="intro">En los caminos de Galicia, la noche guarda una leyenda: una procesión de almas que avanza en silencio, iluminada por la luz de sus velas.</p>
+        <dl class="facts">
+          <div><dt>Origen</dt><dd>Galicia</dd></div>
+          <div><dt>Aparición</dt><dd>Medianoche</dd></div>
+          <div><dt>Señal</dt><dd>Luz de velas</dd></div>
+        </dl>
+      </section>
+      <lib-monster-card
+        imagen="assets/img/procesion.svg"
+        titulo="La procesión de las ánimas"
+        texto="Un camino vacío. Un murmullo lejano. Y unas luces que se acercan entre los árboles. Así empieza el encuentro."
+        tipo="leyenda" textoBoton="Entrar en la leyenda"
+        (botonPulsado)="verHistoria()" />
+    </div>
+    <section class="night-note"><span class="note-number">01 /</span><div><h2>No todas las luces te guían a casa.</h2><p>Descubre su historia, los secretos de la tradición y los lugares donde la imaginación se encuentra con el miedo.</p></div><span class="note-star" aria-hidden="true">✧</span></section>
+<footer class="page-footer"><span>Una mirada al folclore gallego. Relatos para leer cuando cae la noche.</span><span class="folio">HALLOWEEN · 2026</span></footer></main></ion-content>

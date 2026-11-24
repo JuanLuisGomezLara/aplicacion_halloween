@@ -1,0 +1,15 @@
+<article class="card" [attr.data-tipo]="tipo">
+  @if (imagen) {
+    <div class="card__image-wrap"><img class="card__imagen" [src]="imagen" [alt]="titulo" /></div>
+  }
+  <div class="card__cuerpo">
+    <span class="card__tipo"><span aria-hidden="true">✧</span> {{ textoTipo }}</span>
+    <h2 class="card__titulo">{{ titulo }}</h2>
+    <p class="card__texto">{{ texto }}</p>
+    @if (textoBoton) {
+      <button class="card__boton" type="button" (click)="pulsar()">
+        {{ textoBoton }} <span aria-hidden="true">↗</span>
+      </button>
+    }
+  </div>
+</article>
