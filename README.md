@@ -109,7 +109,7 @@ npm start
 
 El formato definitivo del informe debe ajustarse a Normas_Formato_Informe_Tarea.pdf del aula virtual. Ese documento no se ha facilitado, por lo que el informe de apoyo no presupone su formato.
 
-## Decisiones de diseño (6 líneas)
+## Decisiones de diseño
 
 El verde oscuro y los tonos de niebla evocan los bosques gallegos por la noche.<br/>
 El dorado recuerda la luz de las velas y señala los elementos interactivos.<br/>
